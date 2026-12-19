@@ -1,6 +1,6 @@
 ---
 name: sigmaos-octopi-maintenance
-description: Maintain SigmaOS-octopi (system): SigmaOS integration for Octopi package manager: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-octopi (system): SigmaOS integration for Octopi package manager: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-octopi Maintenance & Parity Skill
