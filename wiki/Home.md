@@ -4,7 +4,7 @@ SigmaOS integration for Octopi package manager: package management, config deplo
 
 ## Overview
 
-`SigmaOS-octopi` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-octopi` — SigmaOS integration for Octopi package manager: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 
