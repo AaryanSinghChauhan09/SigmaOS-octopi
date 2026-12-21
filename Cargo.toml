@@ -3,7 +3,7 @@ name = "sigmaos-octopi"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: SigmaOS-octopi"
+description = "SigmaOS integration for Octopi package manager: package management, config deployment, and CLI helpers."
 [[bin]]
 name = "sigmaos-octopi"
 path = "src/main.rs"
