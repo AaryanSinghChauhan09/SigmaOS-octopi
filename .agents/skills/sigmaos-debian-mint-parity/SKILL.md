@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-octopi (system, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-octopi (system, Shell).
 ---
 
 # SigmaOS-octopi — Debian & Linux Mint Parity Skill
